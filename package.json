@@ -1,18 +1,18 @@
 {
-  "name": "TamaRebirth",
-  "version": "26.0.4",
+  "name": "baileys-pro",
+  "version": "1.0.0",
   "description": "baileys whatsapp-api",
   "keywords": [
     "automation",
     "whatsapp",
     "baileys"
   ],
-  "homepage": "https://github.com/TamaRebirth/BaileysPro",
+  "homepage": "https://github.com/freiherrvonpeter/BaileysPro",
   "repository": {
-    "url": "https://github.com/TamaRebirth/BaileysPro"
+    "url": "https://github.com/freiherrvonpeter/BaileysPro"
   },
   "license": "MIT",
-  "author": "TamaRebirth",
+  "author": "freiherrvonpeter",
   "main": "lib/index.js",
   "files": [
     "lib/*",
@@ -50,6 +50,6 @@
     "lib": "lib"
   },
   "bugs": {
-    "url": "https://github.com/TamaRebirth/BaileysPro/isues"
+    "url": "https://github.com/freiherrvonpeter/BaileysPro/isues"
   }
 }
